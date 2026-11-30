@@ -529,13 +529,22 @@
 
           <details class="pcard" id="p-profile">
             <summary class="pcard__summary">
-              <div class="pcard__photo"><img src="assets/photos/profile.jpg?v=5" alt="1인 프로필 촬영본" loading="lazy"></div>
+              <div class="pcard__photo pcard__photo--shots">
+                <div class="shots" data-shots>
+                  <figure><img src="assets/photos/profile-1.jpg?v=1" alt="세미프로필 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/profile-2.jpg?v=1" alt="1인 프로필 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/profile-3.jpg?v=1" alt="필라테스 프로필 촬영본" loading="lazy"></figure>
+                </div>
+                <button type="button" class="shots__nav shots__nav--prev" aria-label="이전 사진" data-shots-prev><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+                <button type="button" class="shots__nav shots__nav--next" aria-label="다음 사진" data-shots-next><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+                <div class="shots__dots" aria-hidden="true"></div>
+              </div>
               <div class="pcard__info">
                 <span class="pcard__tag">Profile</span>
-                <span class="pcard__name">1인 프로필 <em>(직업)</em></span>
-                <span class="pcard__desc">나를 위한 1인 기록 · 세미프로필 55,000원</span>
+                <span class="pcard__name">프로필 촬영 <em>(세미·1인·필라테스)</em></span>
+                <span class="pcard__desc">세미프로필부터 필라테스 프로필까지, 나를 위한 한 장</span>
                 <span class="pcard__row">
-                  <span class="pcard__price">90,000<span>원</span></span>
+                  <span class="pcard__price">55,000<span>원~</span></span>
                   <span class="pcard__more">자세히</span>
                 </span>
               </div>
@@ -546,8 +555,15 @@
                 <div><dt>촬영 시간</dt><dd>60분 <span class="dim">(촬영 → 셀렉 → 1:1 보정)</span></dd></div>
                 <div><dt>포함</dt><dd>보정본 1장 당일 1:1 보정 + 5x7 인화 · 보정본 1장 메일 발송(7일)</dd></div>
                 <div><dt>원본</dt><dd>미포함</dd></div>
-                <div><dt>세미프로</dt><dd>55,000원 · 보정본 1장 + 5x7 인화 + 종이 액자 + 증명 8매 <span class="dim">(50분 · 상반신)</span></dd></div>
               </dl>
+              <div class="tier tier--list">
+                <p class="tier__title">상품 · 금액</p>
+                <ul>
+                  <li><span>세미프로필 <em class="dim">상반신 · 50분 · 보정본 1장 + 5x7 인화 + 종이 액자 + 증명 8매</em></span><b>55,000</b></li>
+                  <li><span>1인 프로필 <em class="dim">상반신·전신·클로즈업 · 60분</em></span><b>90,000</b></li>
+                  <li><span>필라테스 프로필</span><b>150,000</b></li>
+                </ul>
+              </div>
               <div class="options">
                 <p class="options__title">선택 사항</p>
                 <ul>

@@ -969,6 +969,23 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   color: var(--ink-faint);
   line-height: 1.75;
 }
+.tier--list ul {
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+.tier--list li {
+  align-items: baseline;
+  gap: 12px;
+  line-height: 1.6;
+}
+.tier--list li span { flex: 1 1 auto; }
+.tier--list li em { font-style: normal; }
+.tier--list li b {
+  flex: none;
+  font-family: var(--serif);
+  font-size: 15.5px;
+  white-space: nowrap;
+}
 .options ul {
   list-style: none;
   margin: 0;
