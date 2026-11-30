@@ -526,12 +526,12 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: rgba(255, 253, 251, .55);
-  box-shadow: 0 0 0 1px rgba(44, 37, 35, .12);
+  background: rgba(44, 37, 35, .3);
+  box-shadow: 0 0 0 1px rgba(255, 253, 251, .7);
   cursor: pointer;
   transition: background .25s var(--ease), transform .25s var(--ease);
 }
-.tile__dot.is-on { background: var(--blush-deep); transform: scale(1.15); }
+.tile__dot.is-on { background: var(--rose); transform: scale(1.2); }
 .tile__dot:focus-visible { outline: 1px solid var(--rose); outline-offset: 2px; }
 
 /* 준비 중 타일 */
@@ -793,8 +793,8 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .shots__dot {
   width: 16px;
   height: 2px;
-  background: rgba(255, 253, 251, .55);
-  box-shadow: 0 0 0 1px rgba(44, 37, 35, .12);
+  background: rgba(44, 37, 35, .3);
+  box-shadow: 0 0 0 1px rgba(255, 253, 251, .7);
 }
 .shots__dot.is-on {
   background: var(--rose);
