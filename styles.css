@@ -491,11 +491,12 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   width: 42px;
   height: 42px;
   background: rgba(255, 253, 251, .92);
+  border: 1px solid rgba(44, 37, 35, .14);
   display: grid;
   place-items: center;
-  transition: background .3s var(--ease);
+  transition: background .3s var(--ease), border-color .3s var(--ease);
 }
-.duo__card:hover .duo__arrow { background: var(--blush); }
+.duo__card:hover .duo__arrow { background: var(--blush); border-color: var(--blush); }
 .duo__arrow svg { width: 15px; height: 15px; }
 
 /* ---------- 섹션 공통 ---------- */
