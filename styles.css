@@ -307,11 +307,11 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .hero::before {
   content: "";
   position: absolute;
-  top: -160px;
-  right: -140px;
-  width: 520px;
-  height: 520px;
-  background: radial-gradient(circle, var(--blush-soft) 0%, rgba(253, 237, 237, 0) 70%);
+  top: -220px;
+  right: -180px;
+  width: 680px;
+  height: 680px;
+  background: radial-gradient(closest-side, rgba(250, 213, 213, .5) 0%, rgba(250, 213, 213, 0) 100%);
   pointer-events: none;
 }
 .hero__inner {
