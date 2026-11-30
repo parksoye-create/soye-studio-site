@@ -725,34 +725,18 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 }
 .pcard__note b { font-weight: 400; color: var(--rose); }
 
-/* 상담 안내 카드 */
-.pcard--help {
-  grid-column: span 2;
-  display: flex;
-  align-items: center;
-  background: var(--blush-soft);
-  border-color: rgba(169, 97, 93, .16);
-}
-.pcard__help-inner {
-  padding: clamp(26px, 3vw, 38px);
+/* 증명·여권 — 마지막 줄 전체를 쓰는 가로 카드 */
+.pcard--wide { grid-column: span 3; }
+.pcard--wide .pcard__summary {
   display: grid;
-  justify-items: start;
-  gap: 10px;
+  grid-template-columns: minmax(240px, 300px) 1fr;
+  align-items: center;
+  gap: clamp(16px, 2.4vw, 34px);
 }
-.pcard__help-inner .pcard__tag { margin-bottom: 0; }
-.pcard__help-title {
-  font-family: var(--serif);
-  font-size: clamp(17px, 1.9vw, 21px);
-  line-height: 1.55;
-  color: var(--ink);
-}
-.pcard__help-desc {
-  font-size: 13.5px;
-  line-height: 1.85;
-  color: var(--ink-soft);
-  max-width: 46ch;
-  margin-bottom: 6px;
-}
+.pcard--wide .pcard__photo { aspect-ratio: 1 / 1; }
+.pcard--wide .pcard__info { padding: 22px 26px 22px 0; }
+.pcard--wide .pcard__row { max-width: 420px; }
+.pcard--wide .pcard__body { padding-right: 26px; }
 .pcard__row {
   display: flex;
   align-items: baseline;
@@ -1294,7 +1278,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
    ========================================================= */
 @media (max-width: 1080px) {
   .price-grid { grid-template-columns: repeat(2, 1fr); }
-  .pcard--help { grid-column: span 2; }
+  .pcard--wide { grid-column: span 2; }
 }
 
 @media (max-width: 920px) {
@@ -1360,7 +1344,11 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 
   .price-grid { grid-template-columns: 1fr; }
   .price-grid--season { grid-template-columns: 1fr; }
-  .pcard--help { grid-column: auto; }
+  .pcard--wide { grid-column: auto; }
+  .pcard--wide .pcard__summary { grid-template-columns: 1fr; gap: 0; }
+  .pcard--wide .pcard__photo { aspect-ratio: 4 / 5; }
+  .pcard--wide .pcard__info { padding: 20px 22px 22px; }
+  .pcard--wide .pcard__body { padding: 0 22px 24px; }
   .pcard__photo { aspect-ratio: 4 / 5; }
   .spec dt { width: 66px; }
 
