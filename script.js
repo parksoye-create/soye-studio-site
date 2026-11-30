@@ -83,12 +83,20 @@
   document.querySelectorAll('[data-shots]').forEach(function (track) {
     var shots = track.querySelectorAll('figure');
     var box = track.closest('.pcard__photo');
-    if (!box || shots.length < 2) return;
+    if (!box) return;
 
     var prev = box.querySelector('[data-shots-prev]');
     var next = box.querySelector('[data-shots-next]');
     var dotsWrap = box.querySelector('.shots__dots');
     var dots = [];
+
+    /* 사진이 한 장이면 넘기기 버튼과 점 표시를 감춥니다 */
+    if (shots.length < 2) {
+      if (prev) prev.hidden = true;
+      if (next) next.hidden = true;
+      if (dotsWrap) dotsWrap.hidden = true;
+      return;
+    }
 
     if (dotsWrap) {
       shots.forEach(function (_, i) {
@@ -150,6 +158,48 @@
       moved = false;
     }, true);
   });
+
+  /* ---------- 포트폴리오 분류 필터 ---------- */
+  var filterBar = document.querySelector('[data-filters]');
+  var gallery = document.querySelector('[data-gallery]');
+
+  if (filterBar && gallery) {
+    var tiles = Array.prototype.slice.call(gallery.querySelectorAll('.tile[data-cat]'));
+    var buttons = Array.prototype.slice.call(filterBar.querySelectorAll('[data-filter]'));
+
+    buttons.forEach(function (btn) {
+      var key = btn.getAttribute('data-filter');
+      var n = key === 'all' ? tiles.length : tiles.filter(function (t) {
+        return t.getAttribute('data-cat') === key;
+      }).length;
+      if (!n) return;
+      var count = document.createElement('span');
+      count.className = 'filter__count';
+      count.textContent = n;
+      btn.appendChild(count);
+    });
+
+    var applyFilter = function (key) {
+      tiles.forEach(function (t) {
+        var show = key === 'all' || t.getAttribute('data-cat') === key;
+        t.classList.toggle('is-hidden', !show);
+        if (show) t.classList.add('is-in');
+      });
+      buttons.forEach(function (b) {
+        var on = b.getAttribute('data-filter') === key;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    };
+
+    filterBar.addEventListener('click', function (e) {
+      var btn = e.target.closest('[data-filter]');
+      if (!btn) return;
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+
+    applyFilter('all');
+  }
 
   /* ---------- 가격 카드: 한 번에 하나만 펼치기 ---------- */  document.querySelectorAll('.price-grid').forEach(function (grid) {
     var cards = Array.prototype.slice.call(grid.querySelectorAll('details.pcard'));

@@ -515,6 +515,36 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 }
 .gallery__note strong { font-weight: 400; color: var(--ink-soft); }
 
+/* ---------- 포트폴리오 분류 필터 ---------- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 clamp(26px, 3.2vw, 40px);
+}
+.filter {
+  font: inherit;
+  font-size: 13px;
+  letter-spacing: .01em;
+  line-height: 1;
+  color: var(--ink-soft);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: .72em 1.15em;
+  cursor: pointer;
+  transition: background .35s var(--ease), color .35s var(--ease), border-color .35s var(--ease);
+}
+.filter:hover { border-color: var(--rose-soft); color: var(--ink); }
+.filter.is-on {
+  background: var(--rose);
+  border-color: var(--rose);
+  color: #fff;
+}
+.filter:focus-visible { outline: 2px solid var(--rose-soft); outline-offset: 3px; }
+.filter__count { margin-left: .45em; font-size: 11px; opacity: .65; }
+.tile.is-hidden { display: none; }
+
 .panel__head {
   display: flex;
   flex-wrap: wrap;
@@ -1338,6 +1368,8 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   .intro__photo figcaption { font-size: 11px; }
 
   .gallery { gap: 24px 12px; }
+  .filters { gap: 6px; margin-bottom: 24px; }
+  .filter { font-size: 12.5px; padding: .66em 1em; }
   .tile__cap { flex-direction: column; gap: 3px; padding-top: 9px; font-size: 11.5px; }
   .tile__cat { display: block; font-size: 10.5px; margin-right: 0; margin-bottom: 2px; }
   .tile__go { display: none; }
