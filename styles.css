@@ -639,7 +639,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   background: rgba(255, 253, 251, .9);
   color: var(--ink);
   cursor: pointer;
-  opacity: 0;
+  opacity: .95;
   z-index: 2;
   transition: opacity .25s var(--ease), background .25s var(--ease);
 }
@@ -648,9 +648,9 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .shots__nav:focus-visible { opacity: 1; }
 .shots__nav--prev { left: 10px; }
 .shots__nav--next { right: 10px; }
-.pcard:hover .shots__nav { opacity: 1; }
-@media (hover: none) {
-  .shots__nav { opacity: .92; }
+@media (hover: hover) {
+  .shots__nav { opacity: .8; }
+  .pcard:hover .shots__nav, .shots__nav:focus-visible { opacity: 1; }
 }
 .shots__dots {
   position: absolute;
