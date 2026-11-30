@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -67,9 +67,9 @@
 
     <nav class="nav" id="nav" aria-label="주요 메뉴">
       <a href="#about">사진관 소개</a>
+      <a href="#price">상품·가격</a>
       <a href="#portfolio">포트폴리오</a>
       <a href="#onsite">돌잔치·출장</a>
-      <a href="#price">상품·가격</a>
       <a href="#guide">예약 안내</a>
       <a href="#visit">오시는 길</a>
     </nav>
@@ -86,259 +86,40 @@
 
 <main id="main">
 
-  <!-- HERO -->
-  <section class="hero" id="top">
-    <div class="wrap hero__inner">
-      <div class="hero__copy reveal">
-        <p class="eyebrow">Sanbon · Studio &amp; On-location</p>
+  <!-- 사진관 소개 (인트로) -->
+  <section class="intro" id="about">
+    <a class="anchor" id="top" aria-hidden="true"></a>
+    <div class="wrap intro__inner">
+      <div class="intro__copy reveal">
+        <p class="label">About · 산본 소-예 사진관</p>
         <h1>사랑스러운 순간을,<br><span class="hl">산뜻하게</span> 담아드려요</h1>
-        <p class="hero__lede">
-          두 아이 엄마 사진작가가 상담부터 촬영, 세밀한 보정까지 혼자 정성껏 함께합니다.
-          산본 스튜디오 촬영은 물론, 돌잔치·홈스냅·야외스냅까지
-          오늘의 한 장면을 따뜻하고 화사하게 기록해 드릴게요.
+        <p class="intro__lede">
+          두 아이 엄마 사진작가가 상담부터 촬영, 세밀한 보정까지 한 사람이 함께합니다.
+          산본 스튜디오에서, 때로는 우리 집과 연회장으로 찾아가
+          그날의 공기를 천천히 기록해요.
         </p>
-        <div class="hero__actions">
-          <a class="btn btn--primary btn--lg" href="https://booking.naver.com/booking/6/bizes/1392789" target="_blank" rel="noopener">네이버로 예약하기</a>
-          <a class="btn btn--ghost btn--lg" href="#portfolio">촬영 분야 보기</a>
+        <div class="intro__actions">
+          <a class="btn btn--primary" href="https://booking.naver.com/booking/6/bizes/1392789" target="_blank" rel="noopener">네이버로 예약하기</a>
+          <a class="btn btn--ghost" href="#price">상품·가격 보기</a>
         </div>
-        <ul class="hero__meta">
+        <ul class="intro__meta">
           <li>100% 예약제</li>
           <li>1인 작가 진행</li>
           <li>웹용 원본 당일 전달</li>
         </ul>
       </div>
 
-      <div class="hero__visual reveal" data-delay="1">
-        <figure class="hero__figure hero__figure--a">
-          <img src="assets/photos/family.jpg" alt="소-예 사진관 가족사진 촬영본">
-          <figcaption>Studio</figcaption>
-        </figure>
-        <figure class="hero__figure hero__figure--b">
-          <img src="assets/photos/dol-2.jpg" alt="돌잔치 스냅 촬영본">
-          <figcaption>On-location</figcaption>
-        </figure>
-        <div class="hero__badge">
-          <span class="hero__badge-num">106</span>
-          <span class="hero__badge-txt">네이버 방문자 리뷰<br>‘친절해요’ 96명 선택</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 두 가지 촬영 -->
-  <section class="duo" aria-label="촬영 분야 안내">
-    <div class="wrap">
-      <div class="duo__grid">
-        <a class="duo__card reveal" href="#studio" data-tab-link="studio">
-          <figure><img src="assets/photos/baby-4.jpg" alt="스튜디오 촬영본" loading="lazy"></figure>
-          <div class="duo__body">
-            <div>
-              <h3 class="duo__title">스튜디오 촬영</h3>
-              <p class="duo__desc">산본 사진관에서. 가족·백일·돌·증명·프로필·4컷·반려동물까지 한 사람이 끝까지.</p>
-              <div class="duo__tags">
-                <span class="duo__tag">가족</span>
-                <span class="duo__tag">백일·돌</span>
-                <span class="duo__tag">증명·프로필</span>
-                <span class="duo__tag">시즌</span>
-              </div>
-            </div>
-            <span class="duo__arrow" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
-            </span>
-          </div>
-        </a>
-
-        <a class="duo__card reveal" href="#onsite" data-delay="1" data-tab-link="onsite">
-          <figure><img src="assets/photos/home-1.jpg" alt="홈스냅 촬영본" loading="lazy"></figure>
-          <div class="duo__body">
-            <div>
-              <h3 class="duo__title">돌잔치 · 홈스냅<br>야외스냅</h3>
-              <p class="duo__desc">찾아가는 촬영. 돌잔치 연회장, 우리 집, 야외 웨딩까지 그날의 공기를 그대로.</p>
-              <div class="duo__tags">
-                <span class="duo__tag">돌잔치</span>
-                <span class="duo__tag">홈스냅</span>
-                <span class="duo__tag">야외웨딩</span>
-                <span class="duo__tag">가족행사·연주</span>
-              </div>
-            </div>
-            <span class="duo__arrow" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
-            </span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="section section--tint about" id="about">
-    <div class="wrap about__inner">
-      <figure class="about__photo reveal">
-        <img src="assets/photos/xmas-winter.jpg" alt="소-예 사진관 겨울동화 촬영본" loading="lazy">
+      <figure class="intro__photo reveal" data-delay="1">
+        <img src="assets/photos/family.jpg" alt="소-예 사진관 가족사진 촬영본">
+        <figcaption>
+          <span class="intro__photo-cap">Studio in Sanbon</span>
+          <span class="intro__photo-review">네이버 방문자 리뷰 106 · ‘친절해요’ 96</span>
+        </figcaption>
       </figure>
-      <div class="about__copy reveal" data-delay="1">
-        <p class="label">About 소-예</p>
-        <h2>두 아이 엄마의 시선으로,<br>편안한 촬영을 약속해요</h2>
-        <p>
-          소-예 사진관은 경기도 군포 산본동에 있는 인물 중심 사진관이에요.
-          아이를 키우는 엄마이자 1인 작가로서, 낯선 스튜디오에서 긴장하지 않도록
-          대화부터 천천히 시작합니다. “이렇게 찍어 주세요”라는 말이 어려운 분도
-          괜찮아요. 사진 앞에서 편해지는 순간을 함께 만들어 드릴게요.
-        </p>
-        <p>
-          과하게 다듬기보다 자연스러운 리터칭을 지향합니다.
-          피부와 라인은 정돈하되, 그날의 표정과 분위기는 그대로 남겨요.
-          상담부터 촬영, 세밀한 보정까지 모두 한 사람이 진행합니다.
-        </p>
-        <ul class="about__list">
-          <li>스튜디오 촬영 · 돌잔치·홈스냅·야외스냅</li>
-          <li>상담부터 보정까지 1인 작가 진행</li>
-          <li>자연스러운 리터칭 · 과한 보정은 지양</li>
-        </ul>
-      </div>
     </div>
   </section>
 
-  <!-- PORTFOLIO -->
-  <section class="section portfolio" id="portfolio">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="label">Portfolio</p>
-        <h2>촬영 분야</h2>
-        <p class="sec-desc">
-          두 갈래로 나누어 두었어요. 사진관에서 진행하는 <b>스튜디오 촬영</b>과,
-          직접 찾아가는 <b>돌잔치·홈스냅·야외스냅</b>입니다.
-          사진을 누르면 그 촬영의 실제 네이버 리뷰로 이어집니다.
-        </p>
-      </div>
-
-      <span class="anchor" id="studio" aria-hidden="true"></span>
-      <span class="anchor" id="onsite" aria-hidden="true"></span>
-      <div class="tabs reveal" role="tablist" aria-label="포트폴리오 분류">
-        <button class="tab is-active" role="tab" id="tab-studio" aria-selected="true" aria-controls="panel-studio" data-tab="studio">스튜디오 촬영</button>
-        <button class="tab" role="tab" id="tab-onsite" aria-selected="false" aria-controls="panel-onsite" data-tab="onsite">돌잔치 · 홈스냅 · 야외</button>
-      </div>
-
-      <!-- 스튜디오 패널 -->
-      <div class="panel" id="panel-studio" role="tabpanel" aria-labelledby="tab-studio">
-        <div class="panel__head">
-          <p class="panel__desc">산본 사진관 안에서 빛과 배경을 고르고, 아이의 속도에 맞춰 천천히 촬영합니다.</p>
-          <a class="btn btn--ghost btn--sm" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">스튜디오 리뷰 보기 ↗</a>
-        </div>
-
-        <div class="gallery">
-          <a class="tile t-wide reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
-            <figure class="ar-32"><img src="assets/photos/family.jpg" alt="가족사진 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Family</span> &nbsp;세 식구의 웃음 한가득</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-narrow reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
-            <figure class="ar-45"><img src="assets/photos/baby-1.jpg" alt="아기 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Baby</span> &nbsp;웃음이 터진 순간</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-third reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
-            <figure class="ar-45"><img src="assets/photos/kids.jpg" alt="키즈 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Season</span> &nbsp;아이들의 크리스마스</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-third reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
-            <figure class="ar-45"><img src="assets/photos/xmas-winter.jpg" alt="크리스마스 겨울동화 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Season</span> &nbsp;크리스마스 겨울동화</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-third reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
-            <figure class="ar-45"><img src="assets/photos/xmas-self.jpg" alt="크리스마스 셀프룸 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Self</span> &nbsp;연말 한정 셀프룸</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-half reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
-            <figure class="ar-45"><img src="assets/photos/fourcut.jpg" alt="소-예 4컷 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Four cut</span> &nbsp;특별한 날이 아니어도</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-quarter reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
-            <figure class="ar-34"><img src="assets/photos/profile.jpg" alt="1인 프로필 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Profile</span> &nbsp;나를 위한 한 장</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-quarter reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
-            <figure class="ar-34"><img src="assets/photos/idphoto.jpg" alt="증명사진 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">ID photo</span> &nbsp;규격에 맞춘 깔끔한 한 장</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-quarter reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
-            <figure class="ar-34"><img src="assets/photos/pet.jpg" alt="반려동물 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Pet</span> &nbsp;사랑하는 아이의 사랑스러운 순간</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-quarter reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
-            <figure class="ar-43"><img src="assets/photos/growth.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Growth</span> &nbsp;100일, 그날의 기록</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-half reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
-            <figure class="ar-43"><img src="assets/photos/baby-4.jpg" alt="아이 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Baby</span> &nbsp;앉아서 한 컷</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-        </div>
-      </div>
-
-      <!-- 출장 패널 -->
-      <div class="panel" id="panel-onsite" role="tabpanel" aria-labelledby="tab-onsite" hidden>
-        <div class="panel__head">
-          <p class="panel__desc">연회장, 우리 집, 야외까지. 행사장에 미리 도착해 동선을 확인하고, 그날의 표정을 놓치지 않게 담습니다.</p>
-          <a class="btn btn--ghost btn--sm" href="http://pf.kakao.com/_Zkvxfn" target="_blank" rel="noopener">출장 스냅 문의 ↗</a>
-        </div>
-
-        <div class="gallery">
-          <a class="tile t-wide reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
-            <figure class="ar-32"><img src="assets/photos/dol-1.jpg" alt="돌잔치 스냅 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Doljanchi</span> &nbsp;첫돌, 온 가족이 함께한 하루</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-narrow reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
-            <figure class="ar-45"><img src="assets/photos/home-1.jpg" alt="홈스냅 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Home</span> &nbsp;우리 집에서, 가장 편안한 표정</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-half reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
-            <figure class="ar-43"><img src="assets/photos/dol-2.jpg" alt="돌잔치 가족 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Doljanchi</span> &nbsp;돌상 앞에서 남긴 가족사진</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-half reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
-            <figure class="ar-43"><img src="assets/photos/home-2.jpg" alt="홈스냅 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Home</span> &nbsp;낮잠 시간도 촬영의 한 장면</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <a class="tile t-third reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
-            <figure class="ar-45"><img src="assets/photos/dol-3.jpg" alt="돌잔치 한복 촬영본" loading="lazy"></figure>
-            <div class="tile__cap"><span><span class="tile__cat">Doljanchi</span> &nbsp;한복 입은 첫돌</span><span class="tile__go">리뷰 보기 ↗</span></div>
-          </a>
-
-          <div class="tile t-big tile--soon reveal" data-delay="1">
-            <figure class="ar-32">
-              <div class="soon">
-                <span class="soon__mark" aria-hidden="true"></span>
-                <span class="soon__tag">Outdoor Wedding</span>
-                <span class="soon__title">야외웨딩 스냅</span>
-                <span class="soon__desc">야외 웨딩 촬영본을 준비하고 있어요.<br>사진이 도착하면 이 자리에 바로 채워집니다.</span>
-              </div>
-            </figure>
-            <div class="tile__cap"><span><span class="tile__cat">Soon</span> &nbsp;야외웨딩 스냅 자리</span><span class="tile__go">문의하기 ↗</span></div>
-          </div>
-        </div>
-      </div>
-
-      <p class="gallery__note">
-        <span>*</span>
-        <span><strong>사진을 누르면 소-예 사진관의 네이버 방문자 리뷰로 이동합니다.</strong> 게시된 사진은 소-예 사진관 촬영본이며, 고객의 초상권을 위해 무단 저장·사용은 삼가 주세요.</span>
-      </p>
-    </div>
-  </section>
-
-  <!-- PRICE -->
+  <!-- 상품·가격 -->
   <section class="section section--tint price" id="price">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -346,8 +127,70 @@
         <h2>상품 &amp; 가격</h2>
         <p class="sec-desc">
           사진관 공지와 네이버 예약에 안내된 그대로 정리했어요.
-          사진으로 먼저 구분하고, 카드를 누르면 구성과 시간까지 펼쳐집니다.
+          카드를 누르면 구성과 시간, 선택 사항까지 펼쳐집니다.
         </p>
+      </div>
+
+      <!-- 연말 한정 -->
+      <div class="price-group price-group--season">
+        <div class="price-group__head">
+          <h3 class="price-group__title">연말 한정 · 크리스마스</h3>
+          <p class="price-group__note">11월 ~ 1월 초 운영 · 네이버 예약으로 예약</p>
+        </div>
+
+        <div class="price-grid price-grid--season">
+
+          <details class="pcard pcard--season" id="p-xmas">
+            <summary class="pcard__summary">
+              <div class="pcard__photo"><img src="assets/photos/xmas-self.jpg" alt="크리스마스 셀프룸 촬영본" loading="lazy"></div>
+              <div class="pcard__info">
+                <span class="pcard__tag">Season · Self</span>
+                <span class="pcard__name">크리스마스 셀프룸</span>
+                <span class="pcard__desc">트리 아래에서, 우리끼리 찍는 연말 한 장</span>
+                <span class="pcard__row">
+                  <span class="pcard__price">20,000<span>원 / 1인</span></span>
+                  <span class="pcard__more">자세히</span>
+                </span>
+              </div>
+            </summary>
+            <div class="pcard__body">
+              <dl class="spec">
+                <div><dt>촬영 시간</dt><dd>20분 자유 촬영</dd></div>
+                <div><dt>방식</dt><dd>카메라·조명 고정 · 무선 리모컨 사용 <span class="dim">(장비 지참 불필요)</span></dd></div>
+                <div><dt>제공</dt><dd>촬영한 웹용(1800px) 원본 전체 당일 전달</dd></div>
+                <div><dt>인원</dt><dd>1인 20,000원 · 추가 1인당 20,000원 <span class="dim">(영유아·반려동물 포함, 방문 인원 모두 포함)</span></dd></div>
+              </dl>
+              <p class="pcard__tip">처음이어도 괜찮아요. 촬영 전 리모컨 사용법을 안내해 드리고, 작가가 상주해 도와드립니다. 성인 4인 이상은 공간이 협소할 수 있어요.</p>
+              <a class="btn btn--primary btn--full" href="https://booking.naver.com/booking/6/bizes/1392789" target="_blank" rel="noopener">이 상품으로 예약하기</a>
+            </div>
+          </details>
+
+          <details class="pcard pcard--season" id="p-xmas-winter">
+            <summary class="pcard__summary">
+              <div class="pcard__photo"><img src="assets/photos/xmas-winter.jpg" alt="크리스마스 겨울동화 촬영본" loading="lazy"></div>
+              <div class="pcard__info">
+                <span class="pcard__tag">Season · Studio</span>
+                <span class="pcard__name">크리스마스 겨울동화</span>
+                <span class="pcard__desc">눈 내리는 트리 아래, 동화 같은 한 장</span>
+                <span class="pcard__row">
+                  <span class="pcard__price">120,000<span>원</span></span>
+                  <span class="pcard__more">자세히</span>
+                </span>
+              </div>
+            </summary>
+            <div class="pcard__body">
+              <dl class="spec">
+                <div><dt>대상</dt><dd>1인 기준 · 아이 · 형제·자매 · 가족 · 커플</dd></div>
+                <div><dt>소요 시간</dt><dd>40분 <span class="dim">(촬영 → 셀렉)</span></dd></div>
+                <div><dt>포함</dt><dd>웹용(1800px) 10장 당일 제공 · 보정본 3장 메일 발송(7일)</dd></div>
+                <div><dt>미포함</dt><dd>원본 · 액자</dd></div>
+                <div><dt>기간</dt><dd>11월 ~ 1월 초 연말 한정</dd></div>
+              </dl>
+              <a class="btn btn--primary btn--full" href="https://booking.naver.com/booking/6/bizes/1392789" target="_blank" rel="noopener">이 상품으로 예약하기</a>
+            </div>
+          </details>
+
+        </div>
       </div>
 
       <!-- 스튜디오 상품 -->
@@ -365,7 +208,7 @@
               <div class="pcard__info">
                 <span class="pcard__tag">Family</span>
                 <span class="pcard__name">가족사진 <em>(2인~)</em></span>
-                <span class="pcard__desc">온 가족이 한자리에, 화사하게</span>
+                <span class="pcard__desc">온 가족이 한자리에, 화사하게<br><em class="pcard__desc-note">2인은 액자 미포함 · 3인부터 액자 포함</em></span>
                 <span class="pcard__row">
                   <span class="pcard__price">120,000<span>원~</span></span>
                   <span class="pcard__more">자세히</span>
@@ -375,10 +218,11 @@
             <div class="pcard__body">
               <dl class="spec">
                 <div><dt>촬영 시간</dt><dd>촬영 30분 내외 <span class="dim">(준비·촬영·셀렉 총 50분)</span></dd></div>
-                <div><dt>포함</dt><dd>웹용(1800px) 10장 당일 제공 · 보정본 2장 메일 발송 · 액자</dd></div>
+                <div><dt>포함</dt><dd>웹용(1800px) 10장 당일 제공 · 보정본 2장 메일 발송 · 액자 <span class="dim">(3인부터)</span></dd></div>
                 <div><dt>원본</dt><dd>미포함 <span class="dim">(선택 시 30,000원)</span></dd></div>
                 <div><dt>의상</dt><dd>1벌 기준 <span class="dim">(가족사진 외 독사진·소그룹 촬영은 불가)</span></dd></div>
               </dl>
+              <p class="pcard__note"><b>2인은 액자 미포함</b> · <b>3인부터 액자 포함</b>입니다.</p>
               <div class="tier">
                 <p class="tier__title">인원별 금액</p>
                 <ul>
@@ -407,7 +251,7 @@
 
           <details class="pcard" id="p-birth">
             <summary class="pcard__summary">
-              <div class="pcard__photo"><img src="assets/photos/dol-table.jpg" alt="백일·돌 기록 촬영본" loading="lazy"></div>
+              <div class="pcard__photo"><img src="assets/photos/dol-2.jpg" alt="백일·돌 기록 촬영본" loading="lazy"></div>
               <div class="pcard__info">
                 <span class="pcard__tag">Baby</span>
                 <span class="pcard__name">소-예 백일·돌 기록</span>
@@ -556,7 +400,6 @@
                 <div><dt>포함</dt><dd>보정본 1장 당일 1:1 보정 + 5x7 인화 · 보정본 1장 메일 발송(7일)</dd></div>
                 <div><dt>원본</dt><dd>미포함</dd></div>
                 <div><dt>세미프로</dt><dd>55,000원 · 보정본 1장 + 5x7 인화 + 종이 액자 + 증명 8매 <span class="dim">(50분 · 상반신)</span></dd></div>
-                <div><dt>학생프로</dt><dd>45,000원 · 같은 구성 <span class="dim">(초~고등학생)</span></dd></div>
               </dl>
               <div class="options">
                 <p class="options__title">선택 사항</p>
@@ -600,56 +443,6 @@
               </div>
               <p class="pcard__tip">여권·면허증·비자 등 용도에 맞는 규격을 말씀해 주시면 그에 맞춰 촬영합니다.</p>
               <a class="btn btn--primary btn--full" href="https://booking.naver.com/booking/6/bizes/1392789" target="_blank" rel="noopener">예약하기</a>
-            </div>
-          </details>
-
-          <details class="pcard" id="p-xmas">
-            <summary class="pcard__summary">
-              <div class="pcard__photo"><img src="assets/photos/xmas-self.jpg" alt="크리스마스 셀프촬영 촬영본" loading="lazy"></div>
-              <div class="pcard__info">
-                <span class="pcard__tag">Season · Self</span>
-                <span class="pcard__name">크리스마스 셀프촬영</span>
-                <span class="pcard__desc">연말 한정 셀프룸 · 11월 ~ 1월 초</span>
-                <span class="pcard__row">
-                  <span class="pcard__price">20,000<span>원 / 1인</span></span>
-                  <span class="pcard__more">자세히</span>
-                </span>
-              </div>
-            </summary>
-            <div class="pcard__body">
-              <dl class="spec">
-                <div><dt>촬영 시간</dt><dd>20분 자유 촬영</dd></div>
-                <div><dt>방식</dt><dd>카메라·조명 고정 · 무선 리모컨 사용 <span class="dim">(장비 지참 불필요)</span></dd></div>
-                <div><dt>제공</dt><dd>촬영한 웹용(1800px) 원본 전체 당일 전달</dd></div>
-                <div><dt>인원</dt><dd>1인 20,000원 · 추가 1인당 20,000원 <span class="dim">(영유아·반려동물 포함, 방문 인원 모두 포함)</span></dd></div>
-              </dl>
-              <p class="pcard__tip">처음이어도 괜찮아요. 촬영 전 리모컨 사용법을 안내해 드리고, 작가가 상주해 도와드립니다. 성인 4인 이상은 공간이 협소할 수 있어요.</p>
-              <a class="btn btn--primary btn--full" href="https://booking.naver.com/booking/6/bizes/1392789" target="_blank" rel="noopener">이 상품으로 예약하기</a>
-            </div>
-          </details>
-
-          <details class="pcard pcard--season" id="p-xmas-winter">
-            <summary class="pcard__summary">
-              <div class="pcard__photo"><img src="assets/photos/xmas-winter.jpg" alt="크리스마스 겨울동화 촬영본" loading="lazy"></div>
-              <div class="pcard__info">
-                <span class="pcard__tag">Season · Studio</span>
-                <span class="pcard__name">크리스마스 겨울동화</span>
-                <span class="pcard__desc">눈 내리는 트리 아래, 동화 같은 한 장</span>
-                <span class="pcard__row">
-                  <span class="pcard__price">120,000<span>원</span></span>
-                  <span class="pcard__more">자세히</span>
-                </span>
-              </div>
-            </summary>
-            <div class="pcard__body">
-              <dl class="spec">
-                <div><dt>대상</dt><dd>1인 기준 · 아이 · 형제·자매 · 가족 · 커플</dd></div>
-                <div><dt>소요 시간</dt><dd>40분 <span class="dim">(촬영 → 셀렉)</span></dd></div>
-                <div><dt>포함</dt><dd>웹용(1800px) 10장 당일 제공 · 보정본 3장 메일 발송(7일)</dd></div>
-                <div><dt>미포함</dt><dd>원본 · 액자</dd></div>
-                <div><dt>기간</dt><dd>11월 ~ 1월 초 연말 한정</dd></div>
-              </dl>
-              <a class="btn btn--primary btn--full" href="https://booking.naver.com/booking/6/bizes/1392789" target="_blank" rel="noopener">이 상품으로 예약하기</a>
             </div>
           </details>
 
@@ -752,6 +545,135 @@
       <p class="price-note">
         * 스튜디오 상품 가격은 사진관 공지(상품 구성 및 비용안내 · 상품별 안내)와 네이버 예약에 등록된 내용을 기준으로 정리했습니다.
         상품 구성이나 시즌에 따라 달라질 수 있어요. 출장 스냅은 행사 날짜·장소·인원에 따라 견적이 달라지므로 카카오톡 채널로 확인해 주세요.
+      </p>
+    </div>
+  </section>
+
+  <!-- 포트폴리오 -->
+  <section class="section portfolio" id="portfolio">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="label">Portfolio</p>
+        <h2>스튜디오 촬영</h2>
+        <p class="sec-desc">
+          산본 사진관 안에서 빛과 배경을 고르고, 아이의 속도에 맞춰 천천히 촬영합니다.
+          사진을 누르면 그 촬영의 실제 네이버 리뷰로 이어집니다.
+        </p>
+      </div>
+
+      <div class="gallery">
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
+          <figure><img src="assets/photos/family.jpg" alt="가족사진 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Family</span>세 식구의 웃음 한가득</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
+          <figure><img src="assets/photos/baby-1.jpg" alt="아기 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Baby</span>웃음이 터진 순간</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
+          <figure><img src="assets/photos/kids.jpg" alt="키즈 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Season</span>아이들의 크리스마스</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
+          <figure><img src="assets/photos/xmas-winter.jpg" alt="크리스마스 겨울동화 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Season</span>크리스마스 겨울동화</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
+          <figure><img src="assets/photos/xmas-self.jpg" alt="크리스마스 셀프룸 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Self</span>연말 한정 셀프룸</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
+          <figure><img src="assets/photos/fourcut.jpg" alt="소-예 4컷 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Four cut</span>특별한 날이 아니어도</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
+          <figure><img src="assets/photos/profile.jpg" alt="1인 프로필 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Profile</span>나를 위한 한 장</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
+          <figure><img src="assets/photos/idphoto.jpg" alt="증명사진 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">ID photo</span>규격에 맞춘 깔끔한 한 장</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
+          <figure><img src="assets/photos/pet.jpg" alt="반려동물 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Pet</span>사랑하는 아이의 사랑스러운 순간</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+      </div>
+
+      <p class="gallery__note">
+        <span>*</span>
+        <span><strong>사진을 누르면 소-예 사진관의 네이버 방문자 리뷰로 이동합니다.</strong> 게시된 사진은 소-예 사진관 촬영본이며, 고객의 초상권을 위해 무단 저장·사용은 삼가 주세요.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- 돌잔치 · 출장 -->
+  <section class="section section--tint onsite" id="onsite">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="label">On-location</p>
+        <h2>돌잔치 · 홈스냅 · 야외스냅</h2>
+        <p class="sec-desc">
+          연회장, 우리 집, 야외까지. 행사장에 미리 도착해 동선을 확인하고,
+          그날의 표정을 놓치지 않게 담습니다. 일정과 장소를 알려주시면 견적과 함께 안내드려요.
+        </p>
+      </div>
+
+      <div class="panel__head reveal">
+        <p class="panel__desc">돌잔치·가족행사·연주회 같은 행사 촬영도 함께합니다. 원하는 분위기가 있다면 미리 이야기해 주세요.</p>
+        <a class="btn btn--ghost btn--sm" href="http://pf.kakao.com/_Zkvxfn" target="_blank" rel="noopener">출장 스냅 문의 ↗</a>
+      </div>
+
+      <div class="gallery">
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
+          <figure><img src="assets/photos/dol-1.jpg" alt="돌잔치 스냅 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Doljanchi</span>첫돌, 온 가족이 함께한 하루</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
+          <figure><img src="assets/photos/dol-2.jpg" alt="돌잔치 가족 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Doljanchi</span>돌상 앞에서 남긴 가족사진</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
+          <figure><img src="assets/photos/home-1.jpg" alt="홈스냅 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Home</span>우리 집에서, 가장 편안한 표정</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
+          <figure><img src="assets/photos/home-2.jpg" alt="홈스냅 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Home</span>낮잠 시간도 촬영의 한 장면</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
+          <figure><img src="assets/photos/dol-3.jpg" alt="돌잔치 한복 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Doljanchi</span>한복 입은 첫돌</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <div class="tile tile--soon reveal" data-delay="2">
+          <figure>
+            <div class="soon">
+              <span class="soon__mark" aria-hidden="true"></span>
+              <span class="soon__tag">Outdoor Wedding</span>
+              <span class="soon__title">야외웨딩 스냅</span>
+              <span class="soon__desc">야외 웨딩 촬영본을 준비하고 있어요.<br>사진이 도착하면 이 자리에 바로 채워집니다.</span>
+            </div>
+          </figure>
+          <div class="tile__cap"><span><span class="tile__cat">Soon</span>야외웨딩 스냅 자리</span><span class="tile__go">문의하기 ↗</span></div>
+        </div>
+      </div>
+
+      <p class="gallery__note">
+        <span>*</span>
+        <span>게시된 사진은 소-예 사진관 촬영본이며, 고객의 초상권을 위해 무단 저장·사용은 삼가 주세요.</span>
       </p>
     </div>
   </section>
@@ -1022,6 +944,6 @@
   <a class="btn btn--primary" href="https://booking.naver.com/booking/6/bizes/1392789" target="_blank" rel="noopener">네이버 예약</a>
 </div>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
