@@ -1686,6 +1686,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 @media (max-width: 1080px) {
   .price-grid { grid-template-columns: repeat(2, 1fr); }
   .pcard--wide { grid-column: span 2; }
+  .intro__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 360px); }
 }
 
 @media (max-width: 920px) {
