@@ -441,7 +441,6 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .duo__card {
   display: block;
   position: relative;
-  overflow: hidden;
 }
 .duo__card figure {
   margin: 0;
@@ -458,10 +457,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .duo__card:hover img { transform: scale(1.035); }
 .duo__body {
   padding: 26px 0 0;
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 20px;
+  display: block;
 }
 .duo__title {
   font-family: var(--serif);
@@ -489,16 +485,18 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   padding: 4px 10px;
 }
 .duo__arrow {
-  flex: none;
-  width: 44px;
-  height: 44px;
-  border: 1px solid var(--line);
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 42px;
+  height: 42px;
+  background: rgba(255, 253, 251, .92);
   display: grid;
   place-items: center;
-  transition: background .3s var(--ease), border-color .3s var(--ease);
+  transition: background .3s var(--ease);
 }
-.duo__card:hover .duo__arrow { background: var(--blush); border-color: var(--blush); }
-.duo__arrow svg { width: 16px; height: 16px; }
+.duo__card:hover .duo__arrow { background: var(--blush); }
+.duo__arrow svg { width: 15px; height: 15px; }
 
 /* ---------- 섹션 공통 ---------- */
 .section { padding: var(--sec) 0; }
