@@ -382,6 +382,47 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   border-radius: 50%;
   flex: none;
 }
+
+/* 전시 이력 — 작가 소개의 작은 서브 컷 */
+.intro__exhibit {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 1.6vw, 18px);
+  margin-top: clamp(24px, 3vw, 34px);
+  padding: 12px 14px 12px 12px;
+  background: var(--blush-soft);
+  max-width: 420px;
+}
+.intro__exhibit-photo {
+  margin: 0;
+  flex: none;
+  height: clamp(96px, 9.6vw, 124px);
+  background: var(--paper);
+}
+.intro__exhibit-photo img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+}
+.intro__exhibit-label {
+  font-family: var(--latin);
+  font-size: 11px;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  color: var(--rose);
+}
+.intro__exhibit-title {
+  margin-top: 5px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.intro__exhibit-sub {
+  margin-top: 3px;
+  font-size: 11px;
+  letter-spacing: .02em;
+  color: var(--ink-faint);
+}
 .intro__photo { margin: 0; position: relative; }
 .intro__photo img {
   width: 100%;
