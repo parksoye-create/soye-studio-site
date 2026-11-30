@@ -92,9 +92,9 @@
 
     /* 사진이 한 장이면 넘기기 버튼과 점 표시를 감춥니다 */
     if (shots.length < 2) {
-      if (prev) prev.hidden = true;
-      if (next) next.hidden = true;
-      if (dotsWrap) dotsWrap.hidden = true;
+      if (prev) prev.style.display = 'none';
+      if (next) next.style.display = 'none';
+      if (dotsWrap) dotsWrap.style.display = 'none';
       return;
     }
 
