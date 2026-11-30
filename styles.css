@@ -935,6 +935,9 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 
 /* 출장 스냅 카드 */
 .pcard--onsite .pcard__price { font-size: 15px; font-family: var(--sans); color: var(--ink-soft); }
+.spec dd s { color: var(--ink-faint); text-decoration-thickness: 1px; }
+.pcard--onsite .options + .options { margin-top: -4px; }
+.pcard__tip b { font-weight: 400; color: var(--rose); }
 
 /* 가격 카드 안의 준비 중 이미지 자리 */
 .pcard__photo .soon {
