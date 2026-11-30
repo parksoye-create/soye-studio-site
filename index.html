@@ -745,8 +745,14 @@
 
           <details class="pcard pcard--onsite" id="p-wedding">
             <summary class="pcard__summary">
-              <div class="pcard__photo">
-                <img src="assets/photos/outdoor-wedding-1.jpg?v=1" alt="대관령 야외웨딩 스냅 촬영본" loading="lazy">
+              <div class="pcard__photo pcard__photo--shots">
+                <div class="shots" data-shots>
+                  <figure><img src="assets/photos/outdoor-wedding-1.jpg?v=1" alt="대관령 야외웨딩 스냅 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/outdoor-wedding-2.jpg?v=1" alt="당진 야외웨딩 스냅 촬영본" loading="lazy"></figure>
+                </div>
+                <button type="button" class="shots__nav shots__nav--prev" aria-label="이전 사진" data-shots-prev><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+                <button type="button" class="shots__nav shots__nav--next" aria-label="다음 사진" data-shots-next><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+                <div class="shots__dots" aria-hidden="true"></div>
               </div>
               <div class="pcard__info">
                 <span class="pcard__tag">On-location</span>
@@ -760,7 +766,7 @@
             </summary>
             <div class="pcard__body">
               <dl class="spec">
-                <div><dt>장소</dt><dd>대관령 등 야외 로케이션 <span class="dim">(원하는 장소 상담 가능)</span></dd></div>
+                <div><dt>장소</dt><dd>대관령 · 당진 등 야외 로케이션 <span class="dim">(원하는 장소 상담 가능)</span></dd></div>
                 <div><dt>진행</dt><dd>야외 장소·시간대에 맞춰 촬영 · 리마인드 촬영 가능</dd></div>
                 <div><dt>예약</dt><dd>카카오톡 채널로 일정·견적 상담</dd></div>
               </dl>
@@ -836,9 +842,14 @@
           <div class="tile__cap"><span><span class="tile__cat">Home</span>100일아기 홈스냅</span><span class="tile__go">블로그 보기 ↗</span></div>
         </a>
 
-        <div class="tile reveal" data-delay="3">
+        <div class="tile reveal">
           <figure><img src="assets/photos/outdoor-wedding-1.jpg?v=1" alt="대관령 웨딩스냅 촬영본" loading="lazy"></figure>
           <div class="tile__cap"><span><span class="tile__cat">Wedding</span>대관령 웨딩스냅</span><span class="tile__go">블로그 준비 중</span></div>
+        </div>
+
+        <div class="tile reveal" data-delay="1">
+          <figure><img src="assets/photos/outdoor-wedding-2.jpg?v=1" alt="당진 웨딩스냅 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Wedding</span>당진 웨딩스냅</span><span class="tile__go">블로그 준비 중</span></div>
         </div>
       </div>
 
