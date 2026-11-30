@@ -159,6 +159,96 @@
     }, true);
   });
 
+  /* ---------- 포트폴리오 4컷 타일: 사진 넘겨보기 (링크 이동 없이) ---------- */
+  document.querySelectorAll('[data-tile-shots]').forEach(function (track) {
+    var shots = track.querySelectorAll('figure');
+    var media = track.parentElement;
+    if (!media) return;
+
+    var prev = media.querySelector('[data-tile-prev]');
+    var next = media.querySelector('[data-tile-next]');
+    var dotsWrap = media.querySelector('.tile__dots');
+    var dots = [];
+
+    if (shots.length < 2) {
+      if (prev) prev.style.display = 'none';
+      if (next) next.style.display = 'none';
+      if (dotsWrap) dotsWrap.style.display = 'none';
+      return;
+    }
+
+    if (dotsWrap) {
+      shots.forEach(function (_, i) {
+        var d = document.createElement('button');
+        d.type = 'button';
+        d.className = 'tile__dot' + (i === 0 ? ' is-on' : '');
+        d.setAttribute('aria-label', (i + 1) + '번째 사진 보기');
+        dotsWrap.appendChild(d);
+        dots.push(d);
+
+        d.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          jump(i);
+        });
+      });
+    }
+
+    function current() {
+      var w = track.clientWidth || 1;
+      return Math.round(track.scrollLeft / w);
+    }
+
+    function sync() {
+      var i = current();
+      dots.forEach(function (d, k) {
+        d.classList.toggle('is-on', k === i);
+        d.setAttribute('aria-current', k === i ? 'true' : 'false');
+      });
+    }
+
+    function jump(i) {
+      if (i < 0) i = shots.length - 1;
+      if (i > shots.length - 1) i = 0;
+      track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
+      sync();
+    }
+
+    if (prev) prev.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      jump(current() - 1);
+    });
+    if (next) next.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      jump(current() + 1);
+    });
+
+    var t;
+    track.addEventListener('scroll', function () {
+      window.clearTimeout(t);
+      t = window.setTimeout(sync, 70);
+    }, { passive: true });
+
+    /* 사진을 좌우로 밀어 넘길 때 타일 링크가 열리지 않도록 */
+    var moved = false;
+    var startX = 0;
+    track.addEventListener('touchstart', function (e) {
+      moved = false;
+      startX = e.touches[0].clientX;
+    }, { passive: true });
+    track.addEventListener('touchmove', function (e) {
+      if (Math.abs(e.touches[0].clientX - startX) > 8) moved = true;
+    }, { passive: true });
+    track.addEventListener('click', function (e) {
+      if (!moved) return;
+      e.preventDefault();
+      e.stopPropagation();
+      moved = false;
+    }, true);
+  });
+
   /* ---------- 포트폴리오 분류 필터 ---------- */
   var filterBar = document.querySelector('[data-filters]');
   var gallery = document.querySelector('[data-gallery]');
