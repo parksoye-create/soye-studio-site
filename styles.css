@@ -423,7 +423,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   letter-spacing: .02em;
   color: var(--ink-faint);
 }
-.intro__photo { margin: 0; position: relative; }
+.intro__photo { margin: 0 auto; position: relative; max-width: 360px; width: 100%; }
 .intro__photo img {
   width: 100%;
   height: auto;
@@ -1676,7 +1676,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 
   .intro__inner { grid-template-columns: 1fr; gap: clamp(26px, 5vw, 40px); }
   .intro__copy { max-width: none; }
-  .intro__photo { max-width: 520px; }
+  .intro__photo { max-width: 380px; }
 
   .guide__inner, .visit__inner { grid-template-columns: 1fr; gap: 34px; }
 
