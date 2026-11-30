@@ -565,7 +565,6 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .price-group--season .price-group__title { color: var(--rose); }
 .pcard--season { border-color: rgba(169, 97, 93, .22); }
 .pcard--season:hover { border-color: rgba(169, 97, 93, .45); }
-.price-grid--season .pcard__photo { aspect-ratio: 4 / 5; }
 .price-grid--season .pcard__name { font-size: 20px; }
 
 .pcard {
@@ -585,7 +584,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .pcard__summary::-webkit-details-marker { display: none; }
 
 .pcard__photo {
-  aspect-ratio: 4 / 3.4;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
   background: var(--paper-2);
 }
@@ -808,7 +807,6 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 }
 
 /* 출장 스냅 카드 */
-.pcard--onsite .pcard__photo { aspect-ratio: 4 / 3; }
 .pcard--onsite .pcard__price { font-size: 15px; font-family: var(--sans); color: var(--ink-soft); }
 
 /* 가격 카드 안의 준비 중 이미지 자리 */
@@ -1281,7 +1279,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   .price-grid { grid-template-columns: 1fr; }
   .price-grid--season { grid-template-columns: 1fr; }
   .pcard--help { grid-column: auto; }
-  .pcard__photo { aspect-ratio: 4 / 3; }
+  .pcard__photo { aspect-ratio: 4 / 5; }
   .spec dt { width: 66px; }
 
   .mobile-bar { display: flex; }
