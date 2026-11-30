@@ -501,6 +501,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   border-radius: 0;
   background: rgba(255, 253, 251, .9);
   color: var(--ink);
+  box-shadow: 0 1px 8px rgba(44, 37, 35, .1);
   cursor: pointer;
   opacity: .9;
   z-index: 3;
