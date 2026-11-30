@@ -142,7 +142,16 @@
 
           <details class="pcard pcard--season" id="p-xmas">
             <summary class="pcard__summary">
-              <div class="pcard__photo"><img src="assets/photos/xmas-self.jpg?v=3" alt="크리스마스 셀프룸 촬영본" loading="lazy"></div>
+              <div class="pcard__photo pcard__photo--shots">
+                <div class="shots" data-shots>
+                  <figure><img src="assets/photos/xmas-self.jpg?v=3" alt="크리스마스 셀프룸 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/xmas-self-2.jpg" alt="크리스마스 셀프룸 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/xmas-self-3.jpg" alt="크리스마스 셀프룸 촬영본" loading="lazy"></figure>
+                </div>
+                <button type="button" class="shots__nav shots__nav--prev" aria-label="이전 사진" data-shots-prev><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+                <button type="button" class="shots__nav shots__nav--next" aria-label="다음 사진" data-shots-next><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+                <div class="shots__dots" aria-hidden="true"></div>
+              </div>
               <div class="pcard__info">
                 <span class="pcard__tag">Season · Self</span>
                 <span class="pcard__name">크리스마스 셀프룸</span>
@@ -409,9 +418,23 @@
             <summary class="pcard__summary">
               <div class="pcard__photo pcard__photo--shots">
                 <div class="shots" data-shots>
-                  <figure><img src="assets/photos/growth-1.jpg" alt="성장기록 500일 촬영본" loading="lazy"></figure>
-                  <figure><img src="assets/photos/growth-2.jpg" alt="성장기록 풍선 촬영본" loading="lazy"></figure>
-                  <figure><img src="assets/photos/growth-3.jpg" alt="성장기록 500일 의상 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-1.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-2.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-3.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-4.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-5.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-6.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-7.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-8.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-9.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-10.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-11.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-12.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-13.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-14.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-15.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-16.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-17.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
                 </div>
                 <button type="button" class="shots__nav shots__nav--prev" aria-label="이전 사진" data-shots-prev><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
                 <button type="button" class="shots__nav shots__nav--next" aria-label="다음 사진" data-shots-next><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -971,22 +994,92 @@
           <div class="tile__cap"><span><span class="tile__cat">Baby</span>가까이서 담은 얼굴</span><span class="tile__go">리뷰 보기 ↗</span></div>
         </a>
 
-        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
+                <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
           <figure><img src="assets/photos/growth-1.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
-          <div class="tile__cap"><span><span class="tile__cat">Growth</span>500일 기념 촬영</span><span class="tile__go">리뷰 보기 ↗</span></div>
-        </a>
-
-        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
-          <figure><img src="assets/photos/growth-2.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
-          <div class="tile__cap"><span><span class="tile__cat">Growth</span>500일, 그날의 기록</span><span class="tile__go">리뷰 보기 ↗</span></div>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>갓난아기의 첫 기록</span><span class="tile__go">리뷰 보기 ↗</span></div>
         </a>
 
         <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
-          <figure><img src="assets/photos/growth-3.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
-          <div class="tile__cap"><span><span class="tile__cat">Growth</span>500일 의상 한 벌</span><span class="tile__go">리뷰 보기 ↗</span></div>
+          <figure><img src="assets/photos/growth-2.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>토끼 인형과 함께</span><span class="tile__go">리뷰 보기 ↗</span></div>
         </a>
 
-        <a class="tile reveal" data-cat="xmas" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
+          <figure><img src="assets/photos/growth-3.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>하얀 드레스로 한 컷</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
+          <figure><img src="assets/photos/growth-4.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>보닛 쓰고</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
+          <figure><img src="assets/photos/growth-5.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>꽃 사이로</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
+          <figure><img src="assets/photos/growth-6.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>파란 재킷, 분홍 배경</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
+          <figure><img src="assets/photos/growth-7.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>자매의 하얀 셔츠</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
+          <figure><img src="assets/photos/growth-8.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>곰돌이 코스튬</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
+          <figure><img src="assets/photos/growth-9.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>데님 맞춰 입고</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
+          <figure><img src="assets/photos/growth-10.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>풍선 들고</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
+          <figure><img src="assets/photos/growth-11.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>장난감 하나 들고</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
+          <figure><img src="assets/photos/growth-12.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>꽃다발과 드레스</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
+          <figure><img src="assets/photos/growth-13.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>하얀 드레스의 순간</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
+          <figure><img src="assets/photos/growth-14.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>핑크 코트</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
+          <figure><img src="assets/photos/growth-15.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>형제의 한 컷</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
+          <figure><img src="assets/photos/growth-16.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>검정 배경의 신생아</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="growth" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
+          <figure><img src="assets/photos/growth-17.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>노란 한복</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+<a class="tile reveal" data-cat="xmas" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
           <figure><img src="assets/photos/xmas-profile-1.jpg" alt="크리스마스 촬영본" loading="lazy"></figure>
           <div class="tile__cap"><span><span class="tile__cat">Season</span>빨간 배경의 크리스마스 프로필</span><span class="tile__go">리뷰 보기 ↗</span></div>
         </a>
@@ -1054,6 +1147,16 @@
         <a class="tile reveal" data-cat="xmas" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
           <figure><img src="assets/photos/xmas-self.jpg?v=3" alt="크리스마스 촬영본" loading="lazy"></figure>
           <div class="tile__cap"><span><span class="tile__cat">Season</span>연말 한정 셀프룸</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="xmas" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
+          <figure><img src="assets/photos/xmas-self-2.jpg" alt="크리스마스 셀프룸 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Season</span>온 가족이 함께한 셀프룸</span><span class="tile__go">리뷰 보기 ↗</span></div>
+        </a>
+
+        <a class="tile reveal" data-cat="xmas" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
+          <figure><img src="assets/photos/xmas-self-3.jpg" alt="크리스마스 셀프룸 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Season</span>아이 혼자서도 포토존처럼</span><span class="tile__go">리뷰 보기 ↗</span></div>
         </a>
 
         <a class="tile reveal tile--contain" data-cat="cut" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener">
