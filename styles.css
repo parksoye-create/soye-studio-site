@@ -333,10 +333,10 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .hero__copy h1 .hl::after {
   content: "";
   position: absolute;
-  left: -.04em;
-  right: -.04em;
-  bottom: .1em;
-  height: .38em;
+  left: -.06em;
+  right: -.06em;
+  bottom: -.03em;
+  height: .3em;
   background: var(--blush);
   z-index: -1;
 }
@@ -1399,8 +1399,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   .hero__meta { font-size: 11.5px; gap: 4px 0; }
   .hero__meta li { padding-right: 10px; margin-right: 10px; }
   .hero__figure figcaption { bottom: -22px; font-size: 11px; }
-  .hero__badge { padding: 9px 13px; gap: 9px; }
-  .hero__badge-num { font-size: 18px; }
+  .hero__badge { display: none; }
 
   .duo__grid { grid-template-columns: 1fr; gap: 30px; }
   .duo__body { padding-top: 18px; }
