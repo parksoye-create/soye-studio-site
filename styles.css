@@ -384,8 +384,8 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .intro__photo { margin: 0; position: relative; }
 .intro__photo img {
   width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   object-position: center;
 }
 .intro__photo figcaption {
@@ -433,11 +433,11 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .tile img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
-  transition: transform .9s var(--ease), filter .9s var(--ease);
+  transition: filter .9s var(--ease);
 }
-.tile:hover img { transform: scale(1.03); }
+.tile:hover img { filter: brightness(1.02); }
 .tile__cap {
   display: flex;
   align-items: baseline;
@@ -514,6 +514,37 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   gap: 10px;
 }
 .gallery__note strong { font-weight: 400; color: var(--ink-soft); }
+
+/* ---------- 포트폴리오 준비 중 안내 ---------- */
+.portfolio-empty {
+  background: var(--blush-soft);
+  border: 1px solid rgba(169, 97, 93, .16);
+  padding: clamp(46px, 6.4vw, 84px) clamp(24px, 5vw, 56px);
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+}
+.portfolio-empty__mark {
+  width: 52px;
+  height: 1px;
+  background: var(--rose-soft);
+  margin-bottom: 4px;
+}
+.portfolio-empty__title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(19px, 2.2vw, 25px);
+  color: var(--ink);
+  letter-spacing: -.01em;
+}
+.portfolio-empty__desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--ink-soft);
+}
+.portfolio-empty .btn { margin-top: 8px; }
 
 /* ---------- 포트폴리오 분류 필터 ---------- */
 .filters {
@@ -622,11 +653,11 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .pcard__photo img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
-  transition: transform .8s var(--ease);
+  transition: filter .8s var(--ease);
 }
-.pcard:hover .pcard__photo img { transform: scale(1.03); }
+.pcard:hover .pcard__photo img { filter: brightness(1.02); }
 
 /* 사진 여러 장 넘겨보기 */
 .shots {
@@ -650,7 +681,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .shots img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   transition: none;
 }
