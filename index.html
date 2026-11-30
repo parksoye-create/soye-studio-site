@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="styles.css?v=11">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -321,7 +321,16 @@
 
           <details class="pcard" id="p-growth">
             <summary class="pcard__summary">
-              <div class="pcard__photo"><img src="assets/photos/growth.jpg" alt="성장기록 촬영본" loading="lazy"></div>
+              <div class="pcard__photo pcard__photo--shots">
+                <div class="shots" data-shots>
+                  <figure><img src="assets/photos/growth-1.jpg" alt="성장기록 500일 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-2.jpg" alt="성장기록 풍선 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/growth-3.jpg" alt="성장기록 500일 의상 촬영본" loading="lazy"></figure>
+                </div>
+                <button type="button" class="shots__nav shots__nav--prev" aria-label="이전 사진" data-shots-prev><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+                <button type="button" class="shots__nav shots__nav--next" aria-label="다음 사진" data-shots-next><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+                <div class="shots__dots" aria-hidden="true"></div>
+              </div>
               <div class="pcard__info">
                 <span class="pcard__tag">Growth</span>
                 <span class="pcard__name">소-예 성장기록 <em>(베이비·키즈)</em></span>
@@ -628,8 +637,8 @@
         </a>
 
         <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="1">
-          <figure><img src="assets/photos/baby-1.jpg" alt="아기 촬영본" loading="lazy"></figure>
-          <div class="tile__cap"><span><span class="tile__cat">Baby</span>웃음이 터진 순간</span><span class="tile__go">리뷰 보기 ↗</span></div>
+          <figure><img src="assets/photos/growth-2.jpg" alt="성장기록 촬영본" loading="lazy"></figure>
+          <div class="tile__cap"><span><span class="tile__cat">Growth</span>500일, 그날의 기록</span><span class="tile__go">리뷰 보기 ↗</span></div>
         </a>
 
         <a class="tile reveal" href="https://m.place.naver.com/place/1928172129/review/visitor" target="_blank" rel="noopener" data-delay="2">
