@@ -317,16 +317,23 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 }
 .intro__inner {
   display: grid;
-  grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
   grid-template-areas:
-    "photo copy"
-    "exhibit copy";
-  column-gap: clamp(32px, 6vw, 96px);
+    "copy photo"
+    "copy exhibit";
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(36px, 5.4vw, 92px);
   row-gap: clamp(22px, 2.8vw, 34px);
-  align-items: start;
+  align-items: stretch;
   position: relative;
 }
-.intro__copy { grid-area: copy; max-width: 620px; align-self: center; }
+.intro__copy {
+  grid-area: copy;
+  max-width: none;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+}
 .intro__copy .label { margin-bottom: clamp(20px, 2.6vw, 32px); }
 .intro__copy h1 {
   font-size: clamp(24px, 2.7vw, 35px);
@@ -366,7 +373,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   flex-wrap: wrap;
   list-style: none;
   padding: 0;
-  margin: 0;
+  margin: auto 0 0;
   font-size: 13px;
   color: var(--ink-soft);
 }
@@ -397,8 +404,9 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   margin: 0;
   padding: 12px 14px 12px 12px;
   background: var(--blush-soft);
-  max-width: 400px;
+  max-width: none;
   width: 100%;
+  align-self: end;
 }
 .intro__exhibit-photo {
   margin: 0;
@@ -430,7 +438,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   letter-spacing: .02em;
   color: var(--ink-faint);
 }
-.intro__photo { grid-area: photo; margin: 0; position: relative; max-width: 400px; width: 100%; }
+.intro__photo { grid-area: photo; margin: 0; position: relative; max-width: none; width: 100%; align-self: start; }
 .intro__photo img {
   width: 100%;
   height: auto;
@@ -1085,7 +1093,9 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 
 /* 출장 스냅 카드 */
 .pcard--onsite .pcard__price { font-size: 14px; font-family: var(--sans); color: var(--ink-soft); line-height: 1.7; }
-.pcard--onsite .pcard__price b { font-weight: 600; color: var(--ink); }
+.pcard--onsite .pcard__price b { font-weight: 600; color: var(--rose); }
+/* 상단 카드의 '성인 2인 기준'·'2인 작가' 등 포인트 문구도 자세히 안쪽(--rose)과 같게 */
+.pcard__price .pcard__point { color: var(--rose); }
 .pcard--onsite .pcard__row { align-items: flex-start; }
 .spec dd s { color: var(--ink-faint); text-decoration-thickness: 1px; }
 .pcard__price s { color: var(--ink-faint); text-decoration-thickness: 1px; }
@@ -1707,10 +1717,12 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   .intro__inner {
     grid-template-columns: 1fr;
     grid-template-areas: "photo" "copy" "exhibit";
+    grid-template-rows: auto;
     gap: clamp(26px, 5vw, 40px);
     align-items: start;
   }
-  .intro__copy { max-width: none; }
+  .intro__copy { max-width: none; display: block; }
+  .intro__meta { margin-top: 0; }
   .intro__photo { max-width: 380px; margin: 0 auto; }
   .intro__exhibit { max-width: 420px; margin: 0 auto; }
 
