@@ -1076,6 +1076,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .pcard--onsite .pcard__price b { font-weight: 600; color: var(--ink); }
 .pcard--onsite .pcard__row { align-items: flex-start; }
 .spec dd s { color: var(--ink-faint); text-decoration-thickness: 1px; }
+.pcard__price s { color: var(--ink-faint); text-decoration-thickness: 1px; }
 .pcard--onsite .options + .options { margin-top: -4px; }
 .pcard__tip b { font-weight: 400; color: var(--rose); }
 
