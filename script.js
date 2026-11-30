@@ -79,8 +79,79 @@
   }
   handleHash();
 
-  /* ---------- 가격 카드: 한 번에 하나만 펼치기 ---------- */
-  document.querySelectorAll('.price-grid').forEach(function (grid) {
+  /* ---------- 상품 카드 사진 여러 장 넘겨보기 ---------- */
+  document.querySelectorAll('[data-shots]').forEach(function (track) {
+    var shots = track.querySelectorAll('figure');
+    var box = track.closest('.pcard__photo');
+    if (!box || shots.length < 2) return;
+
+    var prev = box.querySelector('[data-shots-prev]');
+    var next = box.querySelector('[data-shots-next]');
+    var dotsWrap = box.querySelector('.shots__dots');
+    var dots = [];
+
+    if (dotsWrap) {
+      shots.forEach(function (_, i) {
+        var d = document.createElement('span');
+        d.className = 'shots__dot' + (i === 0 ? ' is-on' : '');
+        dotsWrap.appendChild(d);
+        dots.push(d);
+      });
+    }
+
+    function current() {
+      var w = track.clientWidth || 1;
+      return Math.round(track.scrollLeft / w);
+    }
+
+    function sync() {
+      var i = current();
+      dots.forEach(function (d, k) { d.classList.toggle('is-on', k === i); });
+    }
+
+    function go(dir) {
+      var i = current() + dir;
+      if (i < 0) i = shots.length - 1;
+      if (i > shots.length - 1) i = 0;
+      track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
+    }
+
+    if (prev) prev.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      go(-1);
+    });
+    if (next) next.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      go(1);
+    });
+
+    var t;
+    track.addEventListener('scroll', function () {
+      window.clearTimeout(t);
+      t = window.setTimeout(sync, 70);
+    }, { passive: true });
+
+    /* 사진을 좌우로 밀어 넘길 때 카드가 펼쳐지지 않도록 */
+    var moved = false;
+    var startX = 0;
+    track.addEventListener('touchstart', function (e) {
+      moved = false;
+      startX = e.touches[0].clientX;
+    }, { passive: true });
+    track.addEventListener('touchmove', function (e) {
+      if (Math.abs(e.touches[0].clientX - startX) > 8) moved = true;
+    }, { passive: true });
+    track.addEventListener('click', function (e) {
+      if (!moved) return;
+      e.preventDefault();
+      e.stopPropagation();
+      moved = false;
+    }, true);
+  });
+
+  /* ---------- 가격 카드: 한 번에 하나만 펼치기 ---------- */  document.querySelectorAll('.price-grid').forEach(function (grid) {
     var cards = Array.prototype.slice.call(grid.querySelectorAll('details.pcard'));
     cards.forEach(function (card) {
       card.addEventListener('toggle', function () {

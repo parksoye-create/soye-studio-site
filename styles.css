@@ -587,6 +587,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   aspect-ratio: 4 / 5;
   overflow: hidden;
   background: var(--paper-2);
+  position: relative;
 }
 .pcard__photo img {
   width: 100%;
@@ -596,6 +597,87 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   transition: transform .8s var(--ease);
 }
 .pcard:hover .pcard__photo img { transform: scale(1.03); }
+
+/* 사진 여러 장 넘겨보기 */
+.shots {
+  display: flex;
+  height: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.shots::-webkit-scrollbar { display: none; }
+.shots figure {
+  flex: 0 0 100%;
+  margin: 0;
+  height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.shots img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: none;
+}
+.pcard:hover .shots img { transform: none; }
+
+.shots__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(44, 37, 35, .14);
+  background: rgba(255, 253, 251, .9);
+  color: var(--ink);
+  cursor: pointer;
+  opacity: 0;
+  z-index: 2;
+  transition: opacity .25s var(--ease), background .25s var(--ease);
+}
+.shots__nav svg { width: 15px; height: 15px; }
+.shots__nav:hover { background: var(--blush); }
+.shots__nav:focus-visible { opacity: 1; }
+.shots__nav--prev { left: 10px; }
+.shots__nav--next { right: 10px; }
+.pcard:hover .shots__nav { opacity: 1; }
+@media (hover: none) {
+  .shots__nav { opacity: .92; }
+}
+.shots__dots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  z-index: 2;
+}
+.shots__dot {
+  width: 16px;
+  height: 2px;
+  background: rgba(255, 253, 251, .55);
+  box-shadow: 0 0 0 1px rgba(44, 37, 35, .12);
+}
+.shots__dot.is-on {
+  background: var(--rose);
+  box-shadow: 0 0 0 1px rgba(44, 37, 35, .18);
+}
+
+/* 프레임 전체를 보여줘야 하는 사진 */
+.pcard__photo--contain img { object-fit: contain; }
+.tile--contain figure { background: var(--paper-2); }
+.tile--contain img { object-fit: contain; }
+.tile--contain:hover img { transform: none; }
 
 .pcard__info { padding: 20px 22px 22px; }
 .pcard__tag {
