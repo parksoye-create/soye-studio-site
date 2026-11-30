@@ -555,10 +555,9 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   gap: clamp(18px, 2.4vw, 32px);
 }
 
-/* 연말 한정 — 상품·가격 맨 위에 크게 */
+/* 연말 한정 — 상품·가격 맨 위에 */
 .price-grid--season {
-  grid-template-columns: repeat(2, 1fr);
-  gap: clamp(20px, 2.8vw, 36px);
+  gap: clamp(18px, 2.4vw, 32px);
 }
 .price-group--season .price-group__head {
   border-bottom-color: rgba(169, 97, 93, .28);
@@ -566,7 +565,8 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 .price-group--season .price-group__title { color: var(--rose); }
 .pcard--season { border-color: rgba(169, 97, 93, .22); }
 .pcard--season:hover { border-color: rgba(169, 97, 93, .45); }
-.price-grid--season .pcard__photo { aspect-ratio: 4 / 3; }
+.price-grid--season .pcard__photo { aspect-ratio: 4 / 5; }
+.price-grid--season .pcard__photo img { object-position: center 26%; }
 .price-grid--season .pcard__name { font-size: 20px; }
 
 .pcard {
