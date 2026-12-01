@@ -1356,16 +1356,6 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   position: relative;
   overflow: hidden;
 }
-.map-card::after {
-  content: "";
-  position: absolute;
-  right: -60px;
-  bottom: -60px;
-  width: 200px;
-  height: 200px;
-  border: 1px solid rgba(169, 97, 93, .14);
-  border-radius: 50%;
-}
 .map-card__pin {
   width: 40px;
   height: 40px;
@@ -1451,12 +1441,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   gap: 30px;
   align-items: start;
 }
-.footer__brand { display: flex; gap: 14px; align-items: center; }
-.footer__mark {
-  height: 38px;
-  width: auto;
-  filter: brightness(0) invert(1) opacity(.85);
-}
+.footer__brand { display: block; }
 .footer__name {
   font-family: var(--serif);
   font-size: 17px;
