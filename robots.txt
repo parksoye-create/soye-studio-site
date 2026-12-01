@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://parksoye-create.github.io/soye-studio-site/sitemap.xml
