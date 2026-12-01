@@ -569,7 +569,15 @@
 
           <details class="pcard" id="p-profile-pilates">
             <summary class="pcard__summary">
-              <div class="pcard__photo"><img src="assets/photos/profile-3.jpg?v=1" alt="필라테스 프로필 촬영본" loading="lazy"></div>
+              <div class="pcard__photo pcard__photo--shots">
+                <div class="shots" data-shots>
+                  <figure><img src="assets/photos/pilates-1.jpg?v=1" alt="필라테스 프로필 촬영본" loading="lazy"></figure>
+                  <figure><img src="assets/photos/pilates-2.jpg?v=1" alt="필라테스 프로필 촬영본" loading="lazy"></figure>
+                </div>
+                <button type="button" class="shots__nav shots__nav--prev" aria-label="이전 사진" data-shots-prev><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+                <button type="button" class="shots__nav shots__nav--next" aria-label="다음 사진" data-shots-next><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+                <div class="shots__dots" aria-hidden="true"></div>
+              </div>
               <div class="pcard__info">
                 <span class="pcard__tag">Pilates</span>
                 <span class="pcard__name">필라테스 프로필</span>
