@@ -1407,13 +1407,13 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
   overflow: hidden;
 }
 .cta__inner { display: grid; justify-items: center; gap: 0; }
-.cta img.cta__mark { height: 46px; margin-bottom: 24px; }
+.cta img.cta__mark { height: 58px; margin-bottom: 22px; }
 .cta h2 {
   font-size: clamp(26px, 3.2vw, 40px);
   margin-bottom: 16px;
 }
 .cta h2.cta__closing {
-  font-size: clamp(19px, 2.1vw, 28px);
+  font-size: clamp(18px, 1.9vw, 22px);
   line-height: 1.86;
   letter-spacing: -.018em;
   word-break: keep-all;
